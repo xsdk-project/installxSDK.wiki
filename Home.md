@@ -5,7 +5,7 @@ To preview the documentation for this script from the repository first install m
 
 Then produce and view the HTML file with
 
-       mkdocs
+       mkdocs build
        open site/README/index.html
 
 When you push the repository the location 
